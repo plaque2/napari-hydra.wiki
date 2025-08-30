@@ -13,17 +13,17 @@ This is the part of the interface that is specific to this plugin and it is stru
 - Tuning
 
 ## General Controls
-<img width="552" height="216" alt="General Controls" src="https://github.com/user-attachments/assets/68cecb86-6227-4ecc-b5bb-b6b9a1898751" />
+<img width="300" alt="General Controls" src="https://github.com/user-attachments/assets/68cecb86-6227-4ecc-b5bb-b6b9a1898751" />
 
 Choose the image layer (image or image stack), the model and the compression size, i.e., the size to which the image(s) will be resized before being fed to the model.
 
 ## Prediction
-<img width="552" height="372" alt="Prediction" src="https://github.com/user-attachments/assets/49a2ef49-57d0-4b0d-bf92-84daf0481465" />
+<img width="300" alt="Prediction" src="https://github.com/user-attachments/assets/49a2ef49-57d0-4b0d-bf92-84daf0481465" />
 
 ## Counting
-<img width="552" height="316" alt="Counting" src="https://github.com/user-attachments/assets/3e842bbd-2cea-4057-9d3b-22f3fc9d1507" />
+<img width="300" alt="Counting" src="https://github.com/user-attachments/assets/3e842bbd-2cea-4057-9d3b-22f3fc9d1507" />
 
 ## Tuning
-<img width="552" height="316" alt="Tuning" src="https://github.com/user-attachments/assets/e7f637f1-2bb8-45b4-a40a-5a5dbae67962" />
+<img width="300" alt="Tuning" src="https://github.com/user-attachments/assets/e7f637f1-2bb8-45b4-a40a-5a5dbae67962" />
 
 # Label Controls
